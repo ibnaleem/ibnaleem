@@ -37,7 +37,7 @@ backend engineering, cryptography, offensive security.
     "received": 102,
     "closed": 98
   },
-  "updated_at": "2026-12-02"
+  "updated_at": "2026-12-04"
 }
 ```
 <!--STATS_END-->
