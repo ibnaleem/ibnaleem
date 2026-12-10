@@ -24,20 +24,20 @@ backend engineering, cryptography, offensive security.
   "repos": 36,
   "followers": 185,
   "stars": 4181,
-  "forks": 415,
+  "forks": 414,
   "top_language": "Go",
-  "commits": 3037,
-  "contributions_last_year": 1379,
+  "commits": 3039,
+  "contributions_last_year": 1380,
   "pull_requests": {
     "received": 180,
-    "closed": 174,
+    "closed": 175,
     "merged": 113
   },
   "issues": {
     "received": 102,
     "closed": 98
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-10"
 }
 ```
 <!--STATS_END-->
