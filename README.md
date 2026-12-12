@@ -22,8 +22,8 @@ backend engineering, cryptography, offensive security.
   "user": "ibnaleem",
   "member_since": 2023,
   "repos": 36,
-  "followers": 186,
-  "stars": 4180,
+  "followers": 187,
+  "stars": 4181,
   "forks": 414,
   "top_language": "Go",
   "commits": 3040,
@@ -37,7 +37,7 @@ backend engineering, cryptography, offensive security.
     "received": 102,
     "closed": 98
   },
-  "updated_at": "2026-12-11"
+  "updated_at": "2026-12-12"
 }
 ```
 <!--STATS_END-->
