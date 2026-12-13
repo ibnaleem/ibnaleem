@@ -23,8 +23,8 @@ backend engineering, cryptography, offensive security.
   "member_since": 2023,
   "repos": 36,
   "followers": 187,
-  "stars": 4181,
-  "forks": 414,
+  "stars": 4184,
+  "forks": 415,
   "top_language": "Go",
   "commits": 3040,
   "contributions_last_year": 1380,
@@ -37,7 +37,7 @@ backend engineering, cryptography, offensive security.
     "received": 102,
     "closed": 98
   },
-  "updated_at": "2026-12-12"
+  "updated_at": "2026-12-13"
 }
 ```
 <!--STATS_END-->
