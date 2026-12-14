@@ -21,23 +21,23 @@ backend engineering, cryptography, offensive security.
 {
   "user": "ibnaleem",
   "member_since": 2023,
-  "repos": 36,
+  "repos": 37,
   "followers": 187,
   "stars": 4184,
   "forks": 415,
   "top_language": "Go",
-  "commits": 3040,
-  "contributions_last_year": 1380,
+  "commits": 3062,
+  "contributions_last_year": 1408,
   "pull_requests": {
-    "received": 180,
-    "closed": 175,
-    "merged": 113
+    "received": 184,
+    "closed": 179,
+    "merged": 117
   },
   "issues": {
     "received": 102,
     "closed": 98
   },
-  "updated_at": "2026-12-13"
+  "updated_at": "2026-12-14"
 }
 ```
 <!--STATS_END-->
