@@ -45,12 +45,12 @@ backend engineering, cryptography, offensive security.
 ![contributions](https://ghchart.rshah.org/ibnaleem)
 
 #### upstream
-- [openclaw/openclaw#222652](https://github.com/openclaw/openclaw/pull/222652) - fix: stop Matrix history reads from repeating the first page when given pageToken
-- [openclaw/openclaw#222481](https://github.com/openclaw/openclaw/pull/222481) fix: show the full saved reply when opening a shortened message on iOS
-- [sherlock-project/sherlock#2394](https://github.com/sherlock-project/sherlock/pull/2394): bluesky target
-- [JuliusBrussee/caveman#1395](https://github.com/JuliusBrussee/caveman/pull/1395): fix doctor/enable deadlock on reordered hook keys
-- [erkamyaman/sleepytoken#452](https://github.com/erkamyaman/sleepytoken/pull/452): fix(report): say a fix branch's checkpoints skipped the repo's git hooks
-- [erkamyaman/sleepytoken#357](https://github.com/erkamyaman/sleepytoken/pull/357): feat(sources): read OpenCode sessions from its SQLite database
-- [Jayy001/Search-That-Hash#210](https://github.com/Jayy001/Search-That-Hash/pull/210): weakpass api for uncommon hashes
+- [openclaw/openclaw#222652](https://github.com/openclaw/openclaw/pull/222652) - fix: stop Matrix history reads from repeating the first page when given `pageToken`
+- [openclaw/openclaw#222481](https://github.com/openclaw/openclaw/pull/222481) - fix: show the full saved reply when opening a shortened message on iOS
+- [sherlock-project/sherlock#2394](https://github.com/sherlock-project/sherlock/pull/2394) - bluesky target
+- [JuliusBrussee/caveman#1395](https://github.com/JuliusBrussee/caveman/pull/1395) - fix doctor/enable deadlock on reordered hook keys
+- [erkamyaman/sleepytoken#452](https://github.com/erkamyaman/sleepytoken/pull/452) - fix(report): say a fix branch's checkpoints skipped the repo's git hooks
+- [erkamyaman/sleepytoken#357](https://github.com/erkamyaman/sleepytoken/pull/357) - feat(sources): read OpenCode sessions from its SQLite database
+- [Jayy001/Search-That-Hash#210](https://github.com/Jayy001/Search-That-Hash/pull/210) - weakpass api for uncommon hashes
 
 <sub>go · rust · c · python · typescript · postgres · redis · linux · burp</sub>
