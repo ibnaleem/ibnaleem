@@ -51,7 +51,8 @@ backend engineering, cryptography, offensive security.
 - [openclaw/openclaw#222481](https://github.com/openclaw/openclaw/pull/222481) - fix: show the full saved reply when opening a shortened message on iOS
 - [sherlock-project/sherlock#2394](https://github.com/sherlock-project/sherlock/pull/2394) - bluesky target
 - [JuliusBrussee/caveman#1395](https://github.com/JuliusBrussee/caveman/pull/1395) - fix doctor/enable deadlock on reordered hook keys
-- [microsoft/FreeHand#765](https://github.com/microsoft/FreeHand/pull/765) - feat: check for new releases and optionally update after a session- #765
+- [microsoft/FreeHand#860](https://github.com/microsoft/FreeHand/pull/860) - feat: tell the terminal when a newer release exists
+- [microsoft/FreeHand#765](https://github.com/microsoft/FreeHand/pull/765) - feat: check for new releases and optionally update after a session
 - [erkamyaman/sleepytoken#452](https://github.com/erkamyaman/sleepytoken/pull/452) - fix(report): say a fix branch's checkpoints skipped the repo's git hooks
 - [erkamyaman/sleepytoken#357](https://github.com/erkamyaman/sleepytoken/pull/357) - feat(sources): read OpenCode sessions from its SQLite database
 - [Jayy001/Search-That-Hash#210](https://github.com/Jayy001/Search-That-Hash/pull/210) - weakpass api for uncommon hashes
