@@ -57,4 +57,16 @@ backend engineering, cryptography, offensive security.
 - [erkamyaman/sleepytoken#357](https://github.com/erkamyaman/sleepytoken/pull/357) - feat(sources): read OpenCode sessions from its SQLite database
 - [Jayy001/Search-That-Hash#210](https://github.com/Jayy001/Search-That-Hash/pull/210) - weakpass api for uncommon hashes
 
+<details>
+<summary>forks</summary>
+  
+- [`ibnaleem/openclaw`](https://github.com/ibnaleem/opencode) (forked from [`openclaw/openclaw`](https://github.com/openclaw/openclaw))
+- [`ibnaleem/opencode`](https://github.com/ibnaleem/opencode) (forked from [`anomalyco/opencode`](https://github.com/anomalyco/opencode))
+- [`ibnaleem/FreeHand`](https://github.com/ibnaleem/FreeHand) (forked from [`microsoft/FreeHand`](https://github.com/microsoft/FreeHand))
+- [`ibnaleem/sleepytoken`](https://github.com/ibnaleem/sleepytoken) (forked from [`erkamyaman/sleepytoken`](https://github.com/erkamyaman/sleepytoken))
+
+</details>
+
+
+
 <sub>go · rust · c · python · typescript · postgres · redis · linux · burp</sub>
