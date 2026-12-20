@@ -45,6 +45,7 @@ backend engineering, cryptography, offensive security.
 ![contributions](https://ghchart.rshah.org/ibnaleem)
 
 #### upstream
+- [openclaw/openclaw#228738](https://github.com/openclaw/openclaw/pull/228738) - fix: refuse to save scheduled jobs whose scripts call tools the job can't use
 - [openclaw/openclaw#228026](https://github.com/openclaw/openclaw/pull/228026) - fix: keep WhatsApp bold and italic working next to Chinese and Japanese text - #228026
 - [openclaw/openclaw#222652](https://github.com/openclaw/openclaw/pull/222652) - fix: stop Matrix history reads from repeating the first page when given `pageToken`
 - [openclaw/openclaw#222481](https://github.com/openclaw/openclaw/pull/222481) - fix: show the full saved reply when opening a shortened message on iOS
