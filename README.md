@@ -50,6 +50,7 @@ backend engineering, cryptography, offensive security.
 - [openclaw/openclaw#228026](https://github.com/openclaw/openclaw/pull/228026) - fix: keep WhatsApp bold and italic working next to Chinese and Japanese text - #228026
 - [openclaw/openclaw#222652](https://github.com/openclaw/openclaw/pull/222652) - fix: stop Matrix history reads from repeating the first page when given `pageToken`
 - [openclaw/openclaw#222481](https://github.com/openclaw/openclaw/pull/222481) - fix: show the full saved reply when opening a shortened message on iOS
+- [erkamyaman/rust-anything#2806](https://github.com/erkamyaman/rust-anything/pull/2806) - fix(obligations): link error paths whose message is a template literal
 - [sherlock-project/sherlock#2394](https://github.com/sherlock-project/sherlock/pull/2394) - bluesky target
 - [JuliusBrussee/caveman#1395](https://github.com/JuliusBrussee/caveman/pull/1395) - fix doctor/enable deadlock on reordered hook keys
 - [microsoft/FreeHand#860](https://github.com/microsoft/FreeHand/pull/860) - feat: tell the terminal when a newer release exists
