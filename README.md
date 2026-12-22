@@ -50,6 +50,7 @@ backend engineering, cryptography, offensive security.
 - [openclaw/openclaw#228026](https://github.com/openclaw/openclaw/pull/228026) - fix: keep WhatsApp bold and italic working next to Chinese and Japanese text
 - [openclaw/openclaw#222652](https://github.com/openclaw/openclaw/pull/222652) - fix: stop Matrix history reads from repeating the first page when given `pageToken`
 - [openclaw/openclaw#222481](https://github.com/openclaw/openclaw/pull/222481) - fix: show the full saved reply when opening a shortened message on iOS
+- [NousResearch/hermes-agent#174661](https://github.com/NousResearch/hermes-agent/pull/174661) - fix(gateway): deliver notice clears raised after the turn ends
 - [NousResearch/hermes-agent#174640](https://github.com/NousResearch/hermes-agent/pull/174640/) - fix(agent): allow side requests on tool-free external processes
 - [erkamyaman/rust-anything#2806](https://github.com/erkamyaman/rust-anything/pull/2806) - fix(obligations): link error paths whose message is a template literal
 - [sherlock-project/sherlock#2394](https://github.com/sherlock-project/sherlock/pull/2394) - bluesky target
