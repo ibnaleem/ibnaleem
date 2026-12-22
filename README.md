@@ -54,6 +54,7 @@ backend engineering, cryptography, offensive security.
 - [erkamyaman/rust-anything#2806](https://github.com/erkamyaman/rust-anything/pull/2806) - fix(obligations): link error paths whose message is a template literal
 - [sherlock-project/sherlock#2394](https://github.com/sherlock-project/sherlock/pull/2394) - bluesky target
 - [JuliusBrussee/caveman#1395](https://github.com/JuliusBrussee/caveman/pull/1395) - fix doctor/enable deadlock on reordered hook keys
+- [NousResearch/hermes-official-plugins#1088](https://github.com/NousResearch/hermes-official-plugins/pull/1088) - fix(directsdk): declare that Claude Code runs no tools of its own
 - [microsoft/FreeHand#860](https://github.com/microsoft/FreeHand/pull/860) - feat: tell the terminal when a newer release exists
 - [microsoft/FreeHand#765](https://github.com/microsoft/FreeHand/pull/765) - feat: check for new releases and optionally update after a session
 - [erkamyaman/sleepytoken#452](https://github.com/erkamyaman/sleepytoken/pull/452) - fix(report): say a fix branch's checkpoints skipped the repo's git hooks
