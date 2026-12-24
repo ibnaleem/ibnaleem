@@ -1,0 +1,187 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{12pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+\hypersetup{pdftitle={Shaffan Aleem - Resume}, pdfauthor={Shaffan Aleem}}
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge Shaffan Aleem} \\ \vspace{1pt}
+    \href{mailto:shaffanaleem@hotmail.com}{\underline{shaffanaleem@hotmail.com}} $|$
+    \href{https://linkedin.com/in/shaffan-a-b7a852255}{\underline{linkedin.com/in/shaffan-a-b7a852255}} $|$
+    \href{https://github.com/ibnaleem}{\underline{github.com/ibnaleem}} $|$
+    \href{https://shaffan.dev}{\underline{shaffan.dev}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Liverpool}{Liverpool, UK}
+      {Bachelor of Science in Computer Science (Honours), final year}{Expected: June 2027}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Engineer}{Feb 2025 -- Present}
+      {Diagnostic World}{Remote, UK}
+      \resumeItemListStart
+        \resumeItem{Single-handedly migrated \textbf{225k patient records and 6M clinical notes} to a new electronic patient record (EPR) system with SQL exports and a \textbf{concurrent Python bulk loader} (Requests, Pandas)}
+        \resumeItem{Cut referral parsing time from \textbf{1--2 minutes to 20--60\,ms} (at least 1,000x faster) by replacing a failure-prone AI OCR step with deterministic regex extraction; only handwritten referrals (0.2 per 1,000) go unparsed}
+        \resumeItem{Restored clinic bookings after an HL7 (healthcare messaging) outage with a \textbf{Go microservice} that now carries \textbf{\textasciitilde 200 appointments/day}, protecting bookings worth \textbf{\textasciitilde\pounds10k/day} in patient revenue}
+        \resumeItem{Built a \textbf{Python SMS reminder service} sending \textbf{\textasciitilde 8,000 appointment reminders/month}}
+        \resumeItem{Built a Python CLI for Jira Service Management triage that looks up patient records (lxml/XPath), labels tickets and resolves missing-report escalations; dry-run by default, idempotent via SQLite state, 36 self-checks}
+        \resumeItem{Provisioned Ubuntu instances on AWS for a clinical PACS (medical imaging) migration}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------OPEN SOURCE-----------
+\section{Open-Source Contributions}
+    \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+          {\textbf{\href{https://github.com/microsoft/FreeHand}{Microsoft -- Freehand}} $|$ \emph{Python -- Microsoft's AI agent harness}}{Dec 2026}
+          \resumeItemListStart
+            \resumeItem{Built \textbf{opt-in automatic updates} with daily PyPI checks, a hung-installer timeout and shared/exclusive file locks, so an update never replaces files a running agent session is using (\href{https://github.com/microsoft/FreeHand/pull/765}{\underline{\#765}})}
+            \resumeItem{Added a background new-release notice to the terminal UI, with opt-outs and a test suite (\href{https://github.com/microsoft/FreeHand/pull/860}{\underline{\#860}})}
+          \resumeItemListEnd
+
+    \resumeProjectHeading
+          {\textbf{\href{https://github.com/openclaw/openclaw}{OpenClaw}} $|$ \emph{TypeScript, Swift -- open-source AI agent}}{Dec 2026}
+          \resumeItemListStart
+            \resumeItem{Fixed \textbf{agent tool-permission checks} on scheduled jobs (\href{https://github.com/openclaw/openclaw/pull/228738}{\underline{\#228738}}), Matrix pagination (\href{https://github.com/openclaw/openclaw/pull/222652}{\underline{\#222652}}), iOS replies (\href{https://github.com/openclaw/openclaw/pull/222481}{\underline{\#222481}}), WhatsApp formatting (\href{https://github.com/openclaw/openclaw/pull/228026}{\underline{\#228026}}), iOS chat lists (\href{https://github.com/openclaw/openclaw/pull/229451}{\underline{\#229451}}) and macOS media (\href{https://github.com/openclaw/openclaw/pull/230773}{\underline{\#230773}})}
+            \resumeItem{Batched memory-import saves, cutting \textbf{40 Git commits to 2} and repository size from 194\,KB to 22\,KB in a 40-fact test, with recovery of interrupted imports (\href{https://github.com/openclaw/openclaw/pull/231397}{\underline{\#231397}})}
+          \resumeItemListEnd
+
+    \resumeProjectHeading
+          {\textbf{\href{https://github.com/NousResearch/hermes-agent}{Nous Research -- Hermes Agent}} $|$ \emph{Python -- self-improving AI agent}}{Dec 2026}
+          \resumeItemListStart
+            \resumeItem{Unblocked side requests on tool-free external agents (\href{https://github.com/NousResearch/hermes-agent/pull/174640}{\underline{\#174640}}) and the official Claude Code plugin (\href{https://github.com/NousResearch/hermes-official-plugins/pull/1088}{\underline{\#1088}}); fixed lost gateway notices (\href{https://github.com/NousResearch/hermes-agent/pull/174661}{\underline{\#174661}}) and multi-agent kanban workspace paths (\href{https://github.com/NousResearch/hermes-agent/pull/174679}{\underline{\#174679}})}
+          \resumeItemListEnd
+
+    \resumeProjectHeading
+          {\textbf{\href{https://github.com/erkamyaman/sleepytoken}{sleepytoken} \& \href{https://github.com/erkamyaman/rust-anything}{Rust Anything}} $|$ \emph{Rust -- overnight coding agents; Rust port verification}}{Dec 2026}
+          \resumeItemListStart
+            \resumeItem{Added \textbf{OpenCode session ingestion from SQLite} with single-snapshot reads and fork de-duplication (\href{https://github.com/erkamyaman/sleepytoken/pull/357}{\underline{\#357}}) and skipped-git-hook reporting (\href{https://github.com/erkamyaman/sleepytoken/pull/452}{\underline{\#452}}) to sleepytoken; linked template-literal errors to failures in Rust Anything (\href{https://github.com/erkamyaman/rust-anything/pull/2806}{\underline{\#2806}}); drafting a Windows webview fix for RSCode, a Rust port of VS Code (\href{https://github.com/rokartur/rscode/pull/1589}{\underline{\#1589}})}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+          {\textbf{\href{https://github.com/ibnaleem/gosearch}{GoSearch}} $|$ \emph{Go -- \textasciitilde 4k GitHub stars, 350+ forks} $|$ \href{https://github.com/ibnaleem/gosearch}{\underline{github.com/ibnaleem/gosearch}}}{Nov 2024 -- Present}
+          \resumeItemListStart
+            \resumeItem{Created an open-source intelligence (OSINT) CLI that finds a username across \textbf{305 websites} using goroutine-per-site fan-out with WaitGroup coordination, plus per-site detectors that cut false positives}
+            \resumeItem{Added HudsonRock, ProxyNova, BreachDirectory and LeakCheck breach APIs, Weakpass hash cracking, domain probes and GitHub enrichment; also contributed to Sherlock (\href{https://github.com/sherlock-project/sherlock/pull/2394}{\underline{\#2394}}) and Search-That-Hash (\href{https://github.com/Jayy001/Search-That-Hash/pull/210}{\underline{\#210}})}
+            \resumeItem{\textbf{600+ commits}; reviewed and merged outside contributors' PRs; featured in the OSINT Newsletter}
+          \resumeItemListEnd
+
+    \resumeProjectHeading
+          {\textbf{AI-Assisted Engineering} $|$ \emph{Claude Code, subagents, hooks, mattpocock/skills, ECC}}{2026 -- Present}
+          \resumeItemListStart
+            \resumeItem{Ran an issue-to-release pipeline with parallel Claude Code subagents: \textbf{17 GoSearch issues into 15 merged fix PRs} (\href{https://github.com/ibnaleem/gosearch/releases/tag/v2.0.3}{\underline{v2.0.3}}), reviewing each agent verdict and approving every merge}
+            \resumeItem{Plan, spec and build test-first with mattpocock/skills and the ECC harness's hooks and rules; extract reusable skills from past sessions, write \texttt{AGENTS.md} conventions and trial Microsoft's SkillOpt}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Go, Python, Rust, TypeScript, SQL (PostgreSQL)} \\
+     \textbf{Agentic AI}{: Claude Code, OpenClaw, Hermes Agent, OpenCode, MCP servers, multi-agent orchestration, subagents, agent skills, hooks} \\
+     \textbf{AI Engineering}{: agent harnesses, context engineering, context compression, tool permissions, spec-driven development, human-in-the-loop review, SkillOpt, ECC} \\
+     \textbf{Backend/Tools}{: REST APIs, Pandas, Requests, concurrent.futures, lxml, SQLite} \\
+     \textbf{Infrastructure}{: Docker, GitHub Actions, AWS, Git, Linux}
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}
