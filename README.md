@@ -54,6 +54,7 @@ backend engineering, cryptography, offensive security.
 - [NousResearch/hermes-agent#174679](https://github.com/NousResearch/hermes-agent/pull/174679) - fix(kanban): hand gateway workers the dispatcher's workspaces root
 - [NousResearch/hermes-agent#174661](https://github.com/NousResearch/hermes-agent/pull/174661) - fix(gateway): deliver notice clears raised after the turn ends
 - [NousResearch/hermes-agent#174640](https://github.com/NousResearch/hermes-agent/pull/174640/) - fix(agent): allow side requests on tool-free external processes
+- [erkamyaman/rust-anything#2963](https://github.com/erkamyaman/rust-anything/pull/2963) - fix: pin uuid.uuid4 with record --pin-clock
 - [erkamyaman/rust-anything#2806](https://github.com/erkamyaman/rust-anything/pull/2806) - fix(obligations): link error paths whose message is a template literal
 - [sherlock-project/sherlock#2394](https://github.com/sherlock-project/sherlock/pull/2394) - bluesky target
 - [JuliusBrussee/caveman#1395](https://github.com/JuliusBrussee/caveman/pull/1395) - fix doctor/enable deadlock on reordered hook keys
