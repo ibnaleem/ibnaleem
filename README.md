@@ -45,6 +45,7 @@ backend engineering, cryptography, offensive security.
 ![contributions](https://ghchart.rshah.org/ibnaleem)
 
 #### upstream
+- [openclaw/openclaw#233266](https://github.com/openclaw/openclaw/pull/233266) - fix: tell agents when a late phone notification was posted
 - [openclaw/openclaw#230773](https://github.com/openclaw/openclaw/pull/230773) - fix(macos): show only images and videos when attaching Media
 - [openclaw/openclaw#229451](https://github.com/openclaw/openclaw/pull/229451) - fix(ios): keep Active Memory recall helpers out of the chat list
 - [openclaw/openclaw#228738](https://github.com/openclaw/openclaw/pull/228738) - fix: refuse to save scheduled jobs whose scripts call tools the job can't use
