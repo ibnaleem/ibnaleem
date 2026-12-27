@@ -45,6 +45,7 @@ backend engineering, cryptography, offensive security.
 ![contributions](https://ghchart.rshah.org/ibnaleem)
 
 #### upstream
+- [openclaw/openclaw#233799](https://github.com/openclaw/openclaw/pull/233799) - fix: use the fallback model when Antigravity fails instead of sending its error as the reply
 - [openclaw/openclaw#233312](https://github.com/openclaw/openclaw/pull/233312) - fix: keep a collapsed sidebar group closed after a quick reload
 - [openclaw/openclaw#233266](https://github.com/openclaw/openclaw/pull/233266) - fix: tell agents when a late phone notification was posted
 - [openclaw/openclaw#230773](https://github.com/openclaw/openclaw/pull/230773) - fix(macos): show only images and videos when attaching Media
