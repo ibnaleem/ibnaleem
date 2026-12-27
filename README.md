@@ -1,9 +1,3 @@
-### shaffan
-
-aka ibnaleem · software engineer @ diagnostic world · university of liverpool
-
-backend engineering, cryptography, offensive security.
-
 <samp>
 <a href="https://shaffan.dev">blog</a> ·
 <a href="https://linkedin.com/in/shaffan-a-b7a852255">linkedin</a> ·
