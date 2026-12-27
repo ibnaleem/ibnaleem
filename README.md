@@ -22,7 +22,7 @@
 
 | PR | Change | Size | Rating | Opened | Open for |
 |---|---|---|---|---|---|
-| [openclaw/openclaw#233312](https://github.com/openclaw/openclaw/pull/233312) | fix: keep a collapsed sidebar group closed after a quick reload | XL | 🐚 platinum hermit | 2026-12-26 | 29h |
+| [openclaw/openclaw#233312](https://github.com/openclaw/openclaw/pull/233312) | fix: keep a collapsed sidebar group closed after a quick reload | XL | 🐚 platinum hermit | 2026-12-26 | 36h |
 
 **Needs proof (2)**
 
@@ -35,7 +35,7 @@
 
 | PR | Change | Size | Rating | Opened | Open for |
 |---|---|---|---|---|---|
-| [openclaw/openclaw#233799](https://github.com/openclaw/openclaw/pull/233799) | fix: use the fallback model when Antigravity fails instead of sending its error as the reply | XL | 🦐 gold shrimp | 2026-12-27 | 11h |
+| [openclaw/openclaw#233799](https://github.com/openclaw/openclaw/pull/233799) | fix: use the fallback model when Antigravity fails instead of sending its error as the reply | XL | 🦐 gold shrimp | 2026-12-27 | 17h |
 | [NousResearch/hermes-agent#174679](https://github.com/NousResearch/hermes-agent/pull/174679) | fix(kanban): hand gateway workers the dispatcher's workspaces root |  |  | 2026-12-22 | 5d |
 | [NousResearch/hermes-agent#174661](https://github.com/NousResearch/hermes-agent/pull/174661) | fix(gateway): deliver notice clears raised after the turn ends |  |  | 2026-12-22 | 5d |
 | [NousResearch/hermes-official-plugins#1088](https://github.com/NousResearch/hermes-official-plugins/pull/1088) | fix(directsdk): declare that Claude Code runs no tools of its own |  |  | 2026-12-22 | 5d |
