@@ -31,18 +31,18 @@ backend engineering, cryptography, offensive security.
 | [openclaw/openclaw#233312](https://github.com/openclaw/openclaw/pull/233312) | fix: keep a collapsed sidebar group closed after a quick reload | XL | 🐚 platinum hermit | 2026-12-26 | 19h |
 | [openclaw/openclaw#233266](https://github.com/openclaw/openclaw/pull/233266) | fix: tell agents when a late phone notification was posted | XS | 🦞 diamond lobster | 2026-12-26 | 21h |
 
-**Needs proof (3)**
+**Needs proof (2)**
 
 | PR | Change | Size | Rating | Opened | Open for |
 |---|---|---|---|---|---|
-| [openclaw/openclaw#233799](https://github.com/openclaw/openclaw/pull/233799) | fix: use the fallback model when Antigravity fails instead of sending its error as the reply | M | 🦪 silver shellfish | 2026-12-27 | 1h |
 | [openclaw/openclaw#230773](https://github.com/openclaw/openclaw/pull/230773) | fix(macos): show only images and videos when attaching Media | S | 🧂 unranked krab | 2026-12-22 | 4d |
 | [openclaw/openclaw#228026](https://github.com/openclaw/openclaw/pull/228026) | fix: keep WhatsApp bold and italic working next to Chinese and Japanese text | S | 🧂 unranked krab | 2026-12-19 | 8d |
 
-**In review (6)**
+**In review (7)**
 
 | PR | Change | Size | Rating | Opened | Open for |
 |---|---|---|---|---|---|
+| [openclaw/openclaw#233799](https://github.com/openclaw/openclaw/pull/233799) | fix: use the fallback model when Antigravity fails instead of sending its error as the reply | M | 🦐 gold shrimp | 2026-12-27 | 1h |
 | [NousResearch/hermes-agent#174679](https://github.com/NousResearch/hermes-agent/pull/174679) | fix(kanban): hand gateway workers the dispatcher's workspaces root |  |  | 2026-12-22 | 5d |
 | [NousResearch/hermes-agent#174661](https://github.com/NousResearch/hermes-agent/pull/174661) | fix(gateway): deliver notice clears raised after the turn ends |  |  | 2026-12-22 | 5d |
 | [NousResearch/hermes-official-plugins#1088](https://github.com/NousResearch/hermes-official-plugins/pull/1088) | fix(directsdk): declare that Claude Code runs no tools of its own |  |  | 2026-12-22 | 5d |
