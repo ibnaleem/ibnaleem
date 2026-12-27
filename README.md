@@ -18,25 +18,24 @@
 <details>
 <summary>every pull request, with links</summary>
 
-**Ready for maintainer (2)**
+**Ready for maintainer (1)**
 
 | PR | Change | Size | Rating | Opened | Open for |
 |---|---|---|---|---|---|
-| [openclaw/openclaw#233312](https://github.com/openclaw/openclaw/pull/233312) | fix: keep a collapsed sidebar group closed after a quick reload | XL | 🐚 platinum hermit | 2026-12-26 | 19h |
-| [openclaw/openclaw#233266](https://github.com/openclaw/openclaw/pull/233266) | fix: tell agents when a late phone notification was posted | XS | 🦞 diamond lobster | 2026-12-26 | 21h |
+| [openclaw/openclaw#233312](https://github.com/openclaw/openclaw/pull/233312) | fix: keep a collapsed sidebar group closed after a quick reload | XL | 🐚 platinum hermit | 2026-12-26 | 29h |
 
 **Needs proof (2)**
 
 | PR | Change | Size | Rating | Opened | Open for |
 |---|---|---|---|---|---|
-| [openclaw/openclaw#230773](https://github.com/openclaw/openclaw/pull/230773) | fix(macos): show only images and videos when attaching Media | S | 🧂 unranked krab | 2026-12-22 | 4d |
+| [openclaw/openclaw#230773](https://github.com/openclaw/openclaw/pull/230773) | fix(macos): show only images and videos when attaching Media | S | 🧂 unranked krab | 2026-12-22 | 5d |
 | [openclaw/openclaw#228026](https://github.com/openclaw/openclaw/pull/228026) | fix: keep WhatsApp bold and italic working next to Chinese and Japanese text | S | 🧂 unranked krab | 2026-12-19 | 8d |
 
 **In review (7)**
 
 | PR | Change | Size | Rating | Opened | Open for |
 |---|---|---|---|---|---|
-| [openclaw/openclaw#233799](https://github.com/openclaw/openclaw/pull/233799) | fix: use the fallback model when Antigravity fails instead of sending its error as the reply | M | 🦐 gold shrimp | 2026-12-27 | 1h |
+| [openclaw/openclaw#233799](https://github.com/openclaw/openclaw/pull/233799) | fix: use the fallback model when Antigravity fails instead of sending its error as the reply | XL | 🦐 gold shrimp | 2026-12-27 | 11h |
 | [NousResearch/hermes-agent#174679](https://github.com/NousResearch/hermes-agent/pull/174679) | fix(kanban): hand gateway workers the dispatcher's workspaces root |  |  | 2026-12-22 | 5d |
 | [NousResearch/hermes-agent#174661](https://github.com/NousResearch/hermes-agent/pull/174661) | fix(gateway): deliver notice clears raised after the turn ends |  |  | 2026-12-22 | 5d |
 | [NousResearch/hermes-official-plugins#1088](https://github.com/NousResearch/hermes-official-plugins/pull/1088) | fix(directsdk): declare that Claude Code runs no tools of its own |  |  | 2026-12-22 | 5d |
@@ -48,13 +47,14 @@
 
 | PR | Change | Size | Rating | Opened | Open for |
 |---|---|---|---|---|---|
-| [openclaw/openclaw#231397](https://github.com/openclaw/openclaw/pull/231397) | fix: keep Learn from Memory imports fast by saving facts together | M | 🧂 unranked krab | 2026-12-23 | 3d |
-| [rokartur/rscode#1589](https://github.com/rokartur/rscode/pull/1589) | fix(webview): keep Windows webviews visible under menus and dialogs | L |  | 2026-12-22 | 4d |
+| [openclaw/openclaw#231397](https://github.com/openclaw/openclaw/pull/231397) | fix: keep Learn from Memory imports fast by saving facts together | M | 🧂 unranked krab | 2026-12-23 | 4d |
+| [rokartur/rscode#1589](https://github.com/rokartur/rscode/pull/1589) | fix(webview): keep Windows webviews visible under menus and dialogs | L |  | 2026-12-22 | 5d |
 
-**Merged (14)**
+**Merged (15)**
 
 | PR | Change | Size | Rating | Opened | Time to merge |
 |---|---|---|---|---|---|
+| [openclaw/openclaw#233266](https://github.com/openclaw/openclaw/pull/233266) | fix: tell agents when a late phone notification was posted | XS | 🦞 diamond lobster | 2026-12-26 | 29h |
 | [erkamyaman/rust-anything#2963](https://github.com/erkamyaman/rust-anything/pull/2963) | fix: pin uuid.uuid4 with record --pin-clock |  |  | 2026-12-25 | 26h |
 | [openclaw/openclaw#229451](https://github.com/openclaw/openclaw/pull/229451) | fix(ios): keep Active Memory recall helpers out of the chat list | XS | 🦞 diamond lobster | 2026-12-21 | 2d |
 | [erkamyaman/rust-anything#2806](https://github.com/erkamyaman/rust-anything/pull/2806) | fix(obligations): link error paths whose message is a template literal |  |  | 2026-12-20 | 23h |
