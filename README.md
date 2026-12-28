@@ -22,26 +22,26 @@
 
 | PR | Change | Size | Rating | Opened | Open for |
 |---|---|---|---|---|---|
-| [openclaw/openclaw#233312](https://github.com/openclaw/openclaw/pull/233312) | fix: keep a collapsed sidebar group closed after a quick reload | XL | 🐚 platinum hermit | 2026-12-26 | 36h |
+| [openclaw/openclaw#233312](https://github.com/openclaw/openclaw/pull/233312) | fix: keep a collapsed sidebar group closed after a quick reload | XL | 🐚 platinum hermit | 2026-12-26 | 41h |
 
 **Needs proof (2)**
 
 | PR | Change | Size | Rating | Opened | Open for |
 |---|---|---|---|---|---|
 | [openclaw/openclaw#230773](https://github.com/openclaw/openclaw/pull/230773) | fix(macos): show only images and videos when attaching Media | S | 🧂 unranked krab | 2026-12-22 | 5d |
-| [openclaw/openclaw#228026](https://github.com/openclaw/openclaw/pull/228026) | fix: keep WhatsApp bold and italic working next to Chinese and Japanese text | S | 🧂 unranked krab | 2026-12-19 | 8d |
+| [openclaw/openclaw#228026](https://github.com/openclaw/openclaw/pull/228026) | fix: keep WhatsApp bold and italic working next to Chinese and Japanese text | S | 🧂 unranked krab | 2026-12-19 | 9d |
 
 **In review (7)**
 
 | PR | Change | Size | Rating | Opened | Open for |
 |---|---|---|---|---|---|
-| [openclaw/openclaw#233799](https://github.com/openclaw/openclaw/pull/233799) | fix: use the fallback model when Antigravity fails instead of sending its error as the reply | XL | 🦐 gold shrimp | 2026-12-27 | 17h |
+| [openclaw/openclaw#233799](https://github.com/openclaw/openclaw/pull/233799) | fix: use the fallback model when Antigravity fails instead of sending its error as the reply | XL | 🦐 gold shrimp | 2026-12-27 | 23h |
 | [NousResearch/hermes-agent#174679](https://github.com/NousResearch/hermes-agent/pull/174679) | fix(kanban): hand gateway workers the dispatcher's workspaces root |  |  | 2026-12-22 | 5d |
 | [NousResearch/hermes-agent#174661](https://github.com/NousResearch/hermes-agent/pull/174661) | fix(gateway): deliver notice clears raised after the turn ends |  |  | 2026-12-22 | 5d |
 | [NousResearch/hermes-official-plugins#1088](https://github.com/NousResearch/hermes-official-plugins/pull/1088) | fix(directsdk): declare that Claude Code runs no tools of its own |  |  | 2026-12-22 | 5d |
 | [NousResearch/hermes-agent#174640](https://github.com/NousResearch/hermes-agent/pull/174640) | fix(agent): allow side requests on tool-free external processes |  |  | 2026-12-22 | 5d |
-| [microsoft/FreeHand#860](https://github.com/microsoft/FreeHand/pull/860) | feat: tell the terminal when a newer release exists |  |  | 2026-12-20 | 7d |
-| [microsoft/FreeHand#765](https://github.com/microsoft/FreeHand/pull/765) | feat: check for new releases and optionally update after a session |  |  | 2026-12-17 | 10d |
+| [microsoft/FreeHand#860](https://github.com/microsoft/FreeHand/pull/860) | feat: tell the terminal when a newer release exists |  |  | 2026-12-20 | 8d |
+| [microsoft/FreeHand#765](https://github.com/microsoft/FreeHand/pull/765) | feat: check for new releases and optionally update after a session |  |  | 2026-12-17 | 11d |
 
 **Draft (2)**
 
