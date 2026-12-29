@@ -2,7 +2,7 @@
 <style>@keyframes live{50%{opacity:.55}}.live{animation:live 2.4s ease-in-out infinite}@media (prefers-reduced-motion:reduce){.live{animation:none}}</style>
 <rect x="0.5" y="0.5" width="999.0" height="1151.0" rx="14" fill="#0d1117" stroke="#30363d"/>
 <text x="28.0" y="50.0" fill="#f0f6fc" font-size="28" font-weight="700">@ibnaleem upstream</text>
-<text x="972.0" y="50.0" fill="#9198a1" font-size="13" text-anchor="end">Updated 29 Dec 2026, 17:14 UTC</text>
+<text x="972.0" y="50.0" fill="#9198a1" font-size="13" text-anchor="end">Updated 29 Dec 2026, 23:32 UTC</text>
 <rect x="28.0" y="76.0" width="147.3" height="104.0" rx="10" fill="#151b23" stroke="#30363d"/>
 <rect x="42.0" y="92.0" width="24.0" height="4.0" rx="2" fill="#9d75f0" />
 <text x="42.0" y="130.0" fill="#f0f6fc" font-size="30" font-weight="700">15</text>
@@ -45,88 +45,88 @@
 <text x="590.0" y="256.0" fill="#9198a1" font-size="13" text-anchor="end">1</text>
 <text x="46.0" y="280.0" fill="#9198a1" font-size="12" >openclaw #233312</text>
 <text x="200.0" y="280.0" fill="#f0f6fc" font-size="12" >fix: keep a collapsed sidebar group closed after a quick…</text>
-<rect x="876.9" y="270.0" width="51.1" height="11.0" rx="4" fill="#199e70" class="live"/>
-<text x="934.0" y="280.0" fill="#9198a1" font-size="11" >3d</text>
+<rect x="872.9" y="270.0" width="55.1" height="11.0" rx="4" fill="#199e70" class="live"/>
+<text x="934.0" y="280.0" fill="#9198a1" font-size="11" >4d</text>
 <rect x="28.0" y="305.0" width="10.0" height="10.0" rx="3" fill="#c98500" />
 <text x="46.0" y="315.0" fill="#f0f6fc" font-size="13" font-weight="700">Needs proof</text>
 <text x="590.0" y="315.0" fill="#9198a1" font-size="13" text-anchor="end">2</text>
 <text x="46.0" y="339.0" fill="#9198a1" font-size="12" >openclaw #230773</text>
 <text x="200.0" y="339.0" fill="#f0f6fc" font-size="12" >fix(macos): show only images and videos when attaching Me…</text>
-<rect x="825.5" y="329.0" width="102.5" height="11.0" rx="4" fill="#c98500" class="live"/>
+<rect x="821.5" y="329.0" width="106.5" height="11.0" rx="4" fill="#c98500" class="live"/>
 <text x="934.0" y="339.0" fill="#9198a1" font-size="11" >7d</text>
 <text x="46.0" y="362.0" fill="#9198a1" font-size="12" >openclaw #228026</text>
 <text x="200.0" y="362.0" fill="#f0f6fc" font-size="12" >fix: keep WhatsApp bold and italic working next to Chines…</text>
-<rect x="773.1" y="352.0" width="154.9" height="11.0" rx="4" fill="#c98500" class="live"/>
+<rect x="769.1" y="352.0" width="158.9" height="11.0" rx="4" fill="#c98500" class="live"/>
 <text x="934.0" y="362.0" fill="#9198a1" font-size="11" >10d</text>
 <rect x="28.0" y="387.0" width="10.0" height="10.0" rx="3" fill="#3987e5" />
 <text x="46.0" y="397.0" fill="#f0f6fc" font-size="13" font-weight="700">In review</text>
 <text x="590.0" y="397.0" fill="#9198a1" font-size="13" text-anchor="end">4</text>
 <text x="46.0" y="421.0" fill="#9198a1" font-size="12" >openclaw #233799</text>
 <text x="200.0" y="421.0" fill="#f0f6fc" font-size="12" >fix: use the fallback model when Antigravity fails instea…</text>
-<rect x="888.4" y="411.0" width="39.6" height="11.0" rx="4" fill="#3987e5" class="live"/>
+<rect x="884.4" y="411.0" width="43.6" height="11.0" rx="4" fill="#3987e5" class="live"/>
 <text x="934.0" y="421.0" fill="#9198a1" font-size="11" >3d</text>
 <text x="46.0" y="444.0" fill="#9198a1" font-size="12" >hermes-agent #174679</text>
 <text x="200.0" y="444.0" fill="#f0f6fc" font-size="12" >fix(kanban): hand gateway workers the dispatcher&#x27;s worksp…</text>
-<rect x="820.7" y="434.0" width="107.3" height="11.0" rx="4" fill="#3987e5" class="live"/>
+<rect x="816.7" y="434.0" width="111.3" height="11.0" rx="4" fill="#3987e5" class="live"/>
 <text x="934.0" y="444.0" fill="#9198a1" font-size="11" >7d</text>
 <text x="46.0" y="467.0" fill="#9198a1" font-size="12" >hermes-agent #174661</text>
 <text x="200.0" y="467.0" fill="#f0f6fc" font-size="12" >fix(gateway): deliver notice clears raised after the turn…</text>
-<rect x="820.4" y="457.0" width="107.6" height="11.0" rx="4" fill="#3987e5" class="live"/>
+<rect x="816.4" y="457.0" width="111.6" height="11.0" rx="4" fill="#3987e5" class="live"/>
 <text x="934.0" y="467.0" fill="#9198a1" font-size="11" >7d</text>
 <text x="46.0" y="490.0" fill="#9198a1" font-size="12" >hermes-officia… #1088</text>
 <text x="200.0" y="490.0" fill="#f0f6fc" font-size="12" >fix(directsdk): declare that Claude Code runs no tools of…</text>
-<rect x="820.0" y="480.0" width="108.0" height="11.0" rx="4" fill="#3987e5" class="live"/>
+<rect x="816.0" y="480.0" width="112.0" height="11.0" rx="4" fill="#3987e5" class="live"/>
 <text x="934.0" y="490.0" fill="#9198a1" font-size="11" >7d</text>
 <rect x="28.0" y="515.0" width="10.0" height="10.0" rx="3" fill="#6e7681" />
 <text x="46.0" y="525.0" fill="#f0f6fc" font-size="13" font-weight="700">Draft</text>
 <text x="590.0" y="525.0" fill="#9198a1" font-size="13" text-anchor="end">2</text>
 <text x="46.0" y="549.0" fill="#9198a1" font-size="12" >openclaw #231397</text>
 <text x="200.0" y="549.0" fill="#f0f6fc" font-size="12" >fix: keep Learn from Memory imports fast by saving facts…</text>
-<rect x="836.6" y="539.0" width="91.4" height="11.0" rx="4" fill="#6e7681" />
+<rect x="832.6" y="539.0" width="95.4" height="11.0" rx="4" fill="#6e7681" />
 <text x="934.0" y="549.0" fill="#9198a1" font-size="11" >6d</text>
 <text x="46.0" y="572.0" fill="#9198a1" font-size="12" >rscode #1589</text>
 <text x="200.0" y="572.0" fill="#f0f6fc" font-size="12" >fix(webview): keep Windows webviews visible under menus a…</text>
-<rect x="825.0" y="562.0" width="103.0" height="11.0" rx="4" fill="#6e7681" />
+<rect x="821.0" y="562.0" width="107.0" height="11.0" rx="4" fill="#6e7681" />
 <text x="934.0" y="572.0" fill="#9198a1" font-size="11" >7d</text>
 <rect x="28.0" y="597.0" width="10.0" height="10.0" rx="3" fill="#9d75f0" />
 <text x="46.0" y="607.0" fill="#f0f6fc" font-size="13" font-weight="700">Merged</text>
 <text x="590.0" y="607.0" fill="#9198a1" font-size="13" text-anchor="end">9</text>
 <text x="46.0" y="631.0" fill="#9198a1" font-size="12" >openclaw #233266</text>
 <text x="200.0" y="631.0" fill="#f0f6fc" font-size="12" >fix: tell agents when a late phone notification was posted</text>
-<rect x="875.8" y="621.0" width="18.3" height="11.0" rx="4" fill="#9d75f0" />
-<text x="900.1" y="631.0" fill="#9198a1" font-size="11" >29h</text>
+<rect x="871.8" y="621.0" width="18.3" height="11.0" rx="4" fill="#9d75f0" />
+<text x="896.1" y="631.0" fill="#9198a1" font-size="11" >29h</text>
 <text x="46.0" y="654.0" fill="#9198a1" font-size="12" >rust-anything #2963</text>
 <text x="200.0" y="654.0" fill="#f0f6fc" font-size="12" >fix: pin uuid.uuid4 with record --pin-clock</text>
-<rect x="868.9" y="644.0" width="16.3" height="11.0" rx="4" fill="#9d75f0" />
-<text x="891.3" y="654.0" fill="#9198a1" font-size="11" >26h</text>
+<rect x="864.9" y="644.0" width="16.3" height="11.0" rx="4" fill="#9d75f0" />
+<text x="887.3" y="654.0" fill="#9198a1" font-size="11" >26h</text>
 <text x="46.0" y="677.0" fill="#9198a1" font-size="12" >openclaw #229451</text>
 <text x="200.0" y="677.0" fill="#f0f6fc" font-size="12" >fix(ios): keep Active Memory recall helpers out of the ch…</text>
-<rect x="803.4" y="667.0" width="31.6" height="11.0" rx="4" fill="#9d75f0" />
-<text x="841.0" y="677.0" fill="#9198a1" font-size="11" >2d</text>
+<rect x="799.4" y="667.0" width="31.6" height="11.0" rx="4" fill="#9d75f0" />
+<text x="837.0" y="677.0" fill="#9198a1" font-size="11" >2d</text>
 <text x="46.0" y="700.0" fill="#9198a1" font-size="12" >rust-anything #2806</text>
 <text x="200.0" y="700.0" fill="#f0f6fc" font-size="12" >fix(obligations): link error paths whose message is a tem…</text>
-<rect x="795.8" y="690.0" width="14.5" height="11.0" rx="4" fill="#9d75f0" />
-<text x="816.3" y="700.0" fill="#9198a1" font-size="11" >23h</text>
+<rect x="791.8" y="690.0" width="14.5" height="11.0" rx="4" fill="#9d75f0" />
+<text x="812.3" y="700.0" fill="#9198a1" font-size="11" >23h</text>
 <text x="46.0" y="723.0" fill="#9198a1" font-size="12" >openclaw #222652</text>
 <text x="200.0" y="723.0" fill="#f0f6fc" font-size="12" >fix: stop Matrix history reads from repeating the first p…</text>
-<rect x="703.1" y="713.0" width="93.6" height="11.0" rx="4" fill="#9d75f0" />
-<text x="802.7" y="723.0" fill="#9198a1" font-size="11" >6d</text>
+<rect x="699.1" y="713.0" width="93.6" height="11.0" rx="4" fill="#9d75f0" />
+<text x="798.7" y="723.0" fill="#9198a1" font-size="11" >6d</text>
 <text x="46.0" y="746.0" fill="#9198a1" font-size="12" >openclaw #228738</text>
 <text x="200.0" y="746.0" fill="#f0f6fc" font-size="12" >fix: refuse to save scheduled jobs whose scripts call too…</text>
-<rect x="788.0" y="736.0" width="6.0" height="11.0" rx="4" fill="#9d75f0" />
-<text x="800.0" y="746.0" fill="#9198a1" font-size="11" >1h</text>
+<rect x="784.0" y="736.0" width="6.0" height="11.0" rx="4" fill="#9d75f0" />
+<text x="796.0" y="746.0" fill="#9198a1" font-size="11" >1h</text>
 <text x="46.0" y="769.0" fill="#9198a1" font-size="12" >openclaw #222481</text>
 <text x="200.0" y="769.0" fill="#f0f6fc" font-size="12" >fix: show the full saved reply when opening a shortened m…</text>
-<rect x="700.0" y="759.0" width="31.4" height="11.0" rx="4" fill="#9d75f0" />
-<text x="737.4" y="769.0" fill="#9198a1" font-size="11" >2d</text>
+<rect x="696.0" y="759.0" width="31.4" height="11.0" rx="4" fill="#9d75f0" />
+<text x="733.4" y="769.0" fill="#9198a1" font-size="11" >2d</text>
 <text x="46.0" y="792.0" fill="#9198a1" font-size="12" >sleepytoken #452</text>
 <text x="200.0" y="792.0" fill="#f0f6fc" font-size="12" >fix(report): say a fix branch&#x27;s checkpoints skipped the r…</text>
-<rect x="726.6" y="782.0" width="6.0" height="11.0" rx="4" fill="#9d75f0" />
-<text x="738.6" y="792.0" fill="#9198a1" font-size="11" >4h</text>
+<rect x="722.6" y="782.0" width="6.0" height="11.0" rx="4" fill="#9d75f0" />
+<text x="734.6" y="792.0" fill="#9198a1" font-size="11" >4h</text>
 <text x="46.0" y="815.0" fill="#9198a1" font-size="12" >sleepytoken #357</text>
 <text x="200.0" y="815.0" fill="#f0f6fc" font-size="12" >feat(sources): read OpenCode sessions from its SQLite dat…</text>
-<rect x="698.0" y="805.0" width="6.0" height="11.0" rx="4" fill="#9d75f0" />
-<text x="710.0" y="815.0" fill="#9198a1" font-size="11" >7h</text>
+<rect x="694.0" y="805.0" width="6.0" height="11.0" rx="4" fill="#9d75f0" />
+<text x="706.0" y="815.0" fill="#9198a1" font-size="11" >7h</text>
 <text x="28.0" y="880.0" fill="#f0f6fc" font-size="18" font-weight="700">Projects</text>
 <text x="114.0" y="880.0" fill="#9198a1" font-size="12" >PRs by status, colours as above</text>
 <text x="28.0" y="914.0" fill="#f0f6fc" font-size="12" >openclaw</text>

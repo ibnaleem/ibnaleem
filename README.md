@@ -22,7 +22,7 @@
 
 | PR | Change | Size | Rating | Opened | Open for |
 |---|---|---|---|---|---|
-| [openclaw/openclaw#233312](https://github.com/openclaw/openclaw/pull/233312) | fix: keep a collapsed sidebar group closed after a quick reload | XL | 🐚 platinum hermit | 2026-12-26 | 3d |
+| [openclaw/openclaw#233312](https://github.com/openclaw/openclaw/pull/233312) | fix: keep a collapsed sidebar group closed after a quick reload | XL | 🐚 platinum hermit | 2026-12-26 | 4d |
 
 **Needs proof (2)**
 
