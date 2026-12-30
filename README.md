@@ -28,7 +28,7 @@
 
 | PR | Change | Size | Rating | Opened | Open for |
 |---|---|---|---|---|---|
-| [openclaw/openclaw#230773](https://github.com/openclaw/openclaw/pull/230773) | fix(macos): show only images and videos when attaching Media | S | 🧂 unranked krab | 2026-12-22 | 7d |
+| [openclaw/openclaw#230773](https://github.com/openclaw/openclaw/pull/230773) | fix(macos): show only images and videos when attaching Media | S | 🧂 unranked krab | 2026-12-22 | 8d |
 | [openclaw/openclaw#228026](https://github.com/openclaw/openclaw/pull/228026) | fix: keep WhatsApp bold and italic working next to Chinese and Japanese text | S | 🧂 unranked krab | 2026-12-19 | 11d |
 
 **In review (4)**
@@ -45,7 +45,7 @@
 | PR | Change | Size | Rating | Opened | Open for |
 |---|---|---|---|---|---|
 | [openclaw/openclaw#231397](https://github.com/openclaw/openclaw/pull/231397) | fix: keep Learn from Memory imports fast by saving facts together | M | 🧂 unranked krab | 2026-12-23 | 7d |
-| [rokartur/rscode#1589](https://github.com/rokartur/rscode/pull/1589) | fix(webview): keep Windows webviews visible under menus and dialogs | L |  | 2026-12-22 | 7d |
+| [rokartur/rscode#1589](https://github.com/rokartur/rscode/pull/1589) | fix(webview): keep Windows webviews visible under menus and dialogs | L |  | 2026-12-22 | 8d |
 
 **Merged (15)**
 
