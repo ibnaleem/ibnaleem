@@ -10,6 +10,8 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 
 USERNAME = os.environ.get("USERNAME", "ibnaleem")
+# PRs opened by others that include my commits.
+EXTRA_PRS = [("microsoft/FreeHand", 877)]
 NOW = datetime.now(timezone.utc)
 STALE_AFTER_DAYS = 180   # open PRs untouched this long are left out
 TIMELINE_DAYS = 21
@@ -93,7 +95,25 @@ def find_label_value(label_names, prefix):
 
 def fetch_pull_requests():
     pull_requests = []
-    for item in search_github("issues", f"is:pr is:public author:{USERNAME} -user:{USERNAME}"):
+    items = search_github("issues", f"is:pr is:public author:{USERNAME} -user:{USERNAME}")
+    seen = {
+        (item["repository_url"].split("/repos/")[1].lower(), item["number"])
+        for item in items
+    }
+    headers = {"Accept": "application/vnd.github+json"}
+    if os.environ.get("GH_TOKEN"):
+        headers["Authorization"] = "Bearer " + os.environ["GH_TOKEN"]
+    for repo, number in EXTRA_PRS:
+        if (repo.lower(), number) in seen:
+            continue
+        request = urllib.request.Request(
+            f"https://api.github.com/repos/{repo}/issues/{number}", headers=headers
+        )
+        with urllib.request.urlopen(request) as response:
+            items.append(json.load(response))
+        seen.add((repo.lower(), number))
+
+    for item in items:
         label_names = [label["name"] for label in item["labels"]]
         finished = item["pull_request"].get("merged_at") or item["closed_at"]
         pull_requests.append({
