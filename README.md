@@ -28,17 +28,17 @@
 
 | PR | Change | Size | Rating | Opened | Open for |
 |---|---|---|---|---|---|
-| [openclaw/openclaw#236771](https://github.com/openclaw/openclaw/pull/236771) | fix: answer with the promised command result first after a Gateway restart | M | 🧂 unranked krab | 2026-12-31 | 3h |
+| [openclaw/openclaw#236771](https://github.com/openclaw/openclaw/pull/236771) | fix: answer with the promised command result first after a Gateway restart | M | 🧂 unranked krab | 2026-12-31 | 11h |
 | [openclaw/openclaw#231397](https://github.com/openclaw/openclaw/pull/231397) | fix: keep Learn from Memory imports fast by saving facts together | M | 🧂 unranked krab | 2026-12-23 | 8d |
-| [openclaw/openclaw#230773](https://github.com/openclaw/openclaw/pull/230773) | fix(macos): show only images and videos when attaching Media | S | 🧂 unranked krab | 2026-12-22 | 8d |
+| [openclaw/openclaw#230773](https://github.com/openclaw/openclaw/pull/230773) | fix(macos): show only images and videos when attaching Media | S | 🧂 unranked krab | 2026-12-22 | 9d |
 | [openclaw/openclaw#228026](https://github.com/openclaw/openclaw/pull/228026) | fix: keep WhatsApp bold and italic working next to Chinese and Japanese text | S | 🧂 unranked krab | 2026-12-19 | 12d |
 
 **In review (6)**
 
 | PR | Change | Size | Rating | Opened | Open for |
 |---|---|---|---|---|---|
-| [agno-agi/agno#12781](https://github.com/agno-agi/agno/pull/12781) | \[fix\] Send developer messages in the Bedrock Converse system param |  |  | 2026-12-31 | 2h |
-| [microsoft/FreeHand#1390](https://github.com/microsoft/FreeHand/pull/1390) | fix(runtime): show thinking from reasoning\_text events and chat reasoning fields |  |  | 2026-12-31 | 5h |
+| [agno-agi/agno#12781](https://github.com/agno-agi/agno/pull/12781) | \[fix\] Send developer messages in the Bedrock Converse system param |  |  | 2026-12-31 | 9h |
+| [microsoft/FreeHand#1390](https://github.com/microsoft/FreeHand/pull/1390) | fix(runtime): show thinking from reasoning\_text events and chat reasoning fields |  |  | 2026-12-31 | 12h |
 | [openclaw/openclaw#233799](https://github.com/openclaw/openclaw/pull/233799) | fix: use the fallback model when Antigravity fails instead of sending its error as the reply | XL | 🦐 gold shrimp | 2026-12-27 | 4d |
 | [NousResearch/hermes-agent#174679](https://github.com/NousResearch/hermes-agent/pull/174679) | fix(kanban): hand gateway workers the dispatcher's workspaces root |  |  | 2026-12-22 | 9d |
 | [NousResearch/hermes-agent#174661](https://github.com/NousResearch/hermes-agent/pull/174661) | fix(gateway): deliver notice clears raised after the turn ends |  |  | 2026-12-22 | 9d |
@@ -48,14 +48,15 @@
 
 | PR | Change | Size | Rating | Opened | Open for |
 |---|---|---|---|---|---|
-| [rokartur/rscode#1589](https://github.com/rokartur/rscode/pull/1589) | fix(webview): keep Windows webviews visible under menus and dialogs | L |  | 2026-12-22 | 8d |
+| [rokartur/rscode#1589](https://github.com/rokartur/rscode/pull/1589) | fix(webview): keep Windows webviews visible under menus and dialogs | L |  | 2026-12-22 | 9d |
 
-**Merged (15)**
+**Merged (16)**
 
 | PR | Change | Size | Rating | Opened | Time to merge |
 |---|---|---|---|---|---|
 | [openclaw/openclaw#233266](https://github.com/openclaw/openclaw/pull/233266) | fix: tell agents when a late phone notification was posted | XS | 🦞 diamond lobster | 2026-12-26 | 29h |
 | [erkamyaman/rust-anything#2963](https://github.com/erkamyaman/rust-anything/pull/2963) | fix: pin uuid.uuid4 with record --pin-clock |  |  | 2026-12-25 | 26h |
+| [microsoft/FreeHand#877](https://github.com/microsoft/FreeHand/pull/877) | Show a daily terminal update notice and handle malformed cached versions |  |  | 2026-12-20 | 6d |
 | [openclaw/openclaw#229451](https://github.com/openclaw/openclaw/pull/229451) | fix(ios): keep Active Memory recall helpers out of the chat list | XS | 🦞 diamond lobster | 2026-12-21 | 2d |
 | [erkamyaman/rust-anything#2806](https://github.com/erkamyaman/rust-anything/pull/2806) | fix(obligations): link error paths whose message is a template literal |  |  | 2026-12-20 | 23h |
 | [openclaw/openclaw#222652](https://github.com/openclaw/openclaw/pull/222652) | fix: stop Matrix history reads from repeating the first page when given pageToken | XS | 🦞 diamond lobster | 2026-12-14 | 6d |
