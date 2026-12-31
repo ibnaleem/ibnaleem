@@ -24,27 +24,30 @@
 |---|---|---|---|---|---|
 | [openclaw/openclaw#233312](https://github.com/openclaw/openclaw/pull/233312) | fix: keep a collapsed sidebar group closed after a quick reload | XL | 🐚 platinum hermit | 2026-12-26 | 5d |
 
-**Needs proof (2)**
+**Needs proof (4)**
 
 | PR | Change | Size | Rating | Opened | Open for |
 |---|---|---|---|---|---|
+| [openclaw/openclaw#236771](https://github.com/openclaw/openclaw/pull/236771) | fix: answer with the promised command result first after a Gateway restart | M | 🧂 unranked krab | 2026-12-31 | 3h |
+| [openclaw/openclaw#231397](https://github.com/openclaw/openclaw/pull/231397) | fix: keep Learn from Memory imports fast by saving facts together | M | 🧂 unranked krab | 2026-12-23 | 8d |
 | [openclaw/openclaw#230773](https://github.com/openclaw/openclaw/pull/230773) | fix(macos): show only images and videos when attaching Media | S | 🧂 unranked krab | 2026-12-22 | 8d |
-| [openclaw/openclaw#228026](https://github.com/openclaw/openclaw/pull/228026) | fix: keep WhatsApp bold and italic working next to Chinese and Japanese text | S | 🧂 unranked krab | 2026-12-19 | 11d |
+| [openclaw/openclaw#228026](https://github.com/openclaw/openclaw/pull/228026) | fix: keep WhatsApp bold and italic working next to Chinese and Japanese text | S | 🧂 unranked krab | 2026-12-19 | 12d |
 
-**In review (4)**
+**In review (6)**
 
 | PR | Change | Size | Rating | Opened | Open for |
 |---|---|---|---|---|---|
+| [agno-agi/agno#12781](https://github.com/agno-agi/agno/pull/12781) | \[fix\] Send developer messages in the Bedrock Converse system param |  |  | 2026-12-31 | 2h |
+| [microsoft/FreeHand#1390](https://github.com/microsoft/FreeHand/pull/1390) | fix(runtime): show thinking from reasoning\_text events and chat reasoning fields |  |  | 2026-12-31 | 5h |
 | [openclaw/openclaw#233799](https://github.com/openclaw/openclaw/pull/233799) | fix: use the fallback model when Antigravity fails instead of sending its error as the reply | XL | 🦐 gold shrimp | 2026-12-27 | 4d |
-| [NousResearch/hermes-agent#174679](https://github.com/NousResearch/hermes-agent/pull/174679) | fix(kanban): hand gateway workers the dispatcher's workspaces root |  |  | 2026-12-22 | 8d |
-| [NousResearch/hermes-agent#174661](https://github.com/NousResearch/hermes-agent/pull/174661) | fix(gateway): deliver notice clears raised after the turn ends |  |  | 2026-12-22 | 8d |
-| [NousResearch/hermes-official-plugins#1088](https://github.com/NousResearch/hermes-official-plugins/pull/1088) | fix(directsdk): declare that Claude Code runs no tools of its own |  |  | 2026-12-22 | 8d |
+| [NousResearch/hermes-agent#174679](https://github.com/NousResearch/hermes-agent/pull/174679) | fix(kanban): hand gateway workers the dispatcher's workspaces root |  |  | 2026-12-22 | 9d |
+| [NousResearch/hermes-agent#174661](https://github.com/NousResearch/hermes-agent/pull/174661) | fix(gateway): deliver notice clears raised after the turn ends |  |  | 2026-12-22 | 9d |
+| [NousResearch/hermes-official-plugins#1088](https://github.com/NousResearch/hermes-official-plugins/pull/1088) | fix(directsdk): declare that Claude Code runs no tools of its own |  |  | 2026-12-22 | 9d |
 
-**Draft (2)**
+**Draft (1)**
 
 | PR | Change | Size | Rating | Opened | Open for |
 |---|---|---|---|---|---|
-| [openclaw/openclaw#231397](https://github.com/openclaw/openclaw/pull/231397) | fix: keep Learn from Memory imports fast by saving facts together | M | 🧂 unranked krab | 2026-12-23 | 7d |
 | [rokartur/rscode#1589](https://github.com/rokartur/rscode/pull/1589) | fix(webview): keep Windows webviews visible under menus and dialogs | L |  | 2026-12-22 | 8d |
 
 **Merged (15)**
