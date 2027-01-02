@@ -5,13 +5,23 @@ import json
 import os
 import re
 import statistics
+import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
 USERNAME = os.environ.get("USERNAME", "ibnaleem")
-# PRs opened by others that include my commits.
+# Manual fallback for PRs opened by others that include my commits.
 EXTRA_PRS = [("microsoft/FreeHand", 877)]
+DISCOVERY_MAX_REQUESTS = 150
+DISCOVERY_MAX_SECONDS = 120
+DISCOVERY_MAX_SEARCH_GROUPS = 12
+DISCOVERY_GLOBAL_PAGES = 1
+DISCOVERY_MAX_OTHER_COMMITS = 20
+DISCOVERY_MAX_COMMITS_PER_OTHER_REPO = 3
+DISCOVERY_MAX_TRACED_PRS = 20
 NOW = datetime.now(timezone.utc)
 STALE_AFTER_DAYS = 180   # open PRs untouched this long are left out
 TIMELINE_DAYS = 21
@@ -47,9 +57,7 @@ THEMES = {
 
 def search_github(kind, query):
     """Return every item for a GitHub search, following pages."""
-    headers = {"Accept": "application/vnd.github+json"}
-    if os.environ.get("GH_TOKEN"):
-        headers["Authorization"] = "Bearer " + os.environ["GH_TOKEN"]
+    headers = github_headers()
     items = []
     page = 1
     while True:
@@ -93,6 +101,332 @@ def find_label_value(label_names, prefix):
     return ""
 
 
+def github_headers():
+    headers = {"Accept": "application/vnd.github+json"}
+    token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = "Bearer " + token
+    return headers
+
+
+class DiscoveryStopped(Exception):
+    pass
+
+
+def is_user(login):
+    return bool(login) and login.lower() == USERNAME.lower()
+
+
+def discover_contributed_pull_requests(authored):
+    """Find PRs by others that contain my commits.
+
+    Commit search covers default branches, so it finds merged PRs, including
+    squash and rebase merges. Tracing my unmerged PRs also finds salvage PRs
+    that kept my original commits, even when another maintainer authored the
+    squash commit. Open PRs by others are not scanned in bulk; EXTRA_PRS covers
+    anything discovery misses.
+    """
+    discovered = []
+    seen = {
+        (item["repository_url"].split("/repos/")[1].lower(), item["number"])
+        for item in authored
+    }
+    cache = {}
+    checked_commits = set()
+    state = {"requests": 0, "search_exhausted": False}
+    started = time.monotonic()
+
+    def warn(message):
+        print("Dashboard discovery: " + message, file=sys.stderr)
+
+    def request(path, body=None):
+        key = (path, json.dumps(body, sort_keys=True)) if body else (path, None)
+        if key in cache:
+            return cache[key]
+        if state["requests"] >= DISCOVERY_MAX_REQUESTS:
+            raise DiscoveryStopped("request limit reached")
+        if state.get("core_exhausted"):
+            raise DiscoveryStopped("GitHub rate limit is nearly exhausted")
+        if time.monotonic() - started > DISCOVERY_MAX_SECONDS:
+            raise DiscoveryStopped("time limit reached")
+        headers = github_headers()
+        data = None
+        if body is not None:
+            headers["Content-Type"] = "application/json"
+            data = json.dumps(body).encode("utf-8")
+        state["requests"] += 1
+        try:
+            with urllib.request.urlopen(
+                urllib.request.Request("https://api.github.com/" + path, data=data, headers=headers),
+                timeout=20,
+            ) as response:
+                result = json.load(response)
+                remaining = response.headers.get("X-RateLimit-Remaining")
+                resource = response.headers.get("X-RateLimit-Resource")
+        except urllib.error.HTTPError as error:
+            remaining = error.headers.get("X-RateLimit-Remaining") if error.headers else None
+            retry = error.headers.get("Retry-After") if error.headers else None
+            if error.code == 429 or (error.code == 403 and (remaining == "0" or retry)):
+                if path.startswith("search/"):
+                    state["search_exhausted"] = True
+                    raise
+                raise DiscoveryStopped(f"GitHub rate limit reached ({error.code})") from error
+            raise
+        cache[key] = result
+        if remaining is not None and remaining.isdigit():
+            if resource == "search_commits" or path.startswith("search/"):
+                if int(remaining) <= 2:
+                    state["search_exhausted"] = True
+            elif resource == "core" and int(remaining) <= 10:
+                # Leave room for the manual fallback requests.
+                state["core_exhausted"] = True
+        return result
+
+    def eligible_repo(repository):
+        name = repository["full_name"]
+        return (
+            not is_user(name.split("/")[0])
+            and not repository.get("fork")
+            and not repository.get("private")
+        )
+
+    def add_pull(repo, pull):
+        base = pull["base"]["repo"]
+        if not eligible_repo(base) or not pull.get("user") or is_user(pull["user"].get("login")):
+            return
+        if base["full_name"].lower() != repo.lower():
+            return
+        if not pull.get("merged_at") and pull.get("state") != "open":
+            return
+        key = (base["full_name"].lower(), pull["number"])
+        if key in seen:
+            return
+        item = {
+            "repository_url": base["url"],
+            "number": pull["number"],
+            "title": pull["title"],
+            "html_url": pull["html_url"],
+            "labels": [{"name": label["name"]} for label in pull["labels"]],
+            "pull_request": {"merged_at": pull.get("merged_at")},
+            "state": pull["state"],
+            "created_at": pull["created_at"],
+            "closed_at": pull["closed_at"],
+            "updated_at": pull["updated_at"],
+            "draft": pull.get("draft", False),
+        }
+        # Check the fields the renderer needs before accepting this PR.
+        for field in ("created_at", "updated_at", "closed_at"):
+            if item[field] is not None:
+                parse_time(item[field])
+        item["title"].strip()
+        parse_time(item["created_at"])
+        parse_time(item["updated_at"])
+        if item["pull_request"]["merged_at"]:
+            parse_time(item["pull_request"]["merged_at"])
+        discovered.append(item)
+        seen.add(key)
+
+    def map_commit(repo, commit):
+        if not is_user((commit.get("author") or {}).get("login")):
+            return
+        if len(commit.get("parents") or []) > 1:
+            return
+        key = (repo.lower(), commit["sha"])
+        if key in checked_commits:
+            return
+        checked_commits.add(key)
+        try:
+            pulls = request(f"repos/{repo}/commits/{commit['sha']}/pulls?per_page=100")
+            for pull in pulls:
+                try:
+                    add_pull(repo, pull)
+                except Exception as error:
+                    warn(f"skipping a PR for {repo}@{commit['sha'][:10]}: {error}")
+        except DiscoveryStopped:
+            raise
+        except Exception as error:
+            warn(f"could not read PRs for {repo}@{commit['sha'][:10]}: {error}")
+
+    def search_commits(query, max_pages):
+        found = []
+        for page in range(1, max_pages + 1):
+            if state["search_exhausted"]:
+                warn("commit search stopped to preserve the search rate limit")
+                break
+            parameters = urllib.parse.urlencode({
+                "q": query, "per_page": 100, "page": page,
+                "sort": "committer-date", "order": "desc",
+            })
+            try:
+                result = request("search/commits?" + parameters)
+                if result.get("incomplete_results"):
+                    warn("GitHub returned partial commit search results")
+                batch = result["items"]
+                found.extend(batch)
+                if len(batch) < 100 or len(found) >= result["total_count"]:
+                    break
+                if page == max_pages and result["total_count"] > len(found) and query != f"author:{USERNAME} -user:{USERNAME}":
+                    warn(f"commit search limited to {max_pages} page(s) for: {query}")
+            except DiscoveryStopped:
+                raise
+            except Exception as error:
+                warn(f"commit search failed: {error}")
+                break
+        return found
+
+    try:
+        known = {}
+        candidates = [
+            item["repository_url"].split("/repos/")[1] for item in authored
+        ] + [repo for repo, _ in EXTRA_PRS]
+        for repo in candidates:
+            if not is_user(repo.split("/")[0]):
+                known.setdefault(repo.lower(), repo)
+
+        # Search my existing upstream repositories first. A global search also
+        # returns many copies of the same commits in unrelated repositories.
+        base_query = f"author:{USERNAME} -user:{USERNAME}"
+        groups = []
+        group = []
+        for repo in known.values():
+            proposed = group + [repo]
+            query = base_query + " " + " ".join("repo:" + name for name in proposed)
+            if group and len(query) > 240:
+                groups.append(group)
+                group = [repo]
+            else:
+                group = proposed
+        if group:
+            groups.append(group)
+
+        known_shas = set()
+        for group in groups[:DISCOVERY_MAX_SEARCH_GROUPS]:
+            query = base_query + " " + " ".join("repo:" + name for name in group)
+            for commit in search_commits(query, 2):
+                try:
+                    repository = commit["repository"]
+                    repo = repository["full_name"]
+                    if eligible_repo(repository) and repo.lower() in known:
+                        known_shas.add(commit["sha"])
+                        map_commit(repo, commit)
+                except DiscoveryStopped:
+                    raise
+                except Exception as error:
+                    warn(f"skipping a commit: {error}")
+        if len(groups) > DISCOVERY_MAX_SEARCH_GROUPS:
+            warn("some upstream repositories were skipped because of the search limit")
+
+        # A salvage PR can preserve a commit from my own unmerged PR while the
+        # final squash commit is authored by a maintainer.
+        try:
+            trace_unmerged_commits(authored, request, map_commit, checked_commits, warn)
+        except DiscoveryStopped:
+            raise
+        except Exception as error:
+            warn(f"could not trace unmerged PRs: {error}")
+
+        # Look for contributions to repositories where I have no PR of my own.
+        global_commits = search_commits(base_query, DISCOVERY_GLOBAL_PAGES)
+        unknown_counts = {}
+        unknown_total = 0
+        for commit in global_commits:
+            try:
+                repository = commit["repository"]
+                repo = repository["full_name"]
+                if not eligible_repo(repository) or repo.lower() in known:
+                    continue
+                if commit["sha"] in known_shas:
+                    continue
+                if unknown_total >= DISCOVERY_MAX_OTHER_COMMITS:
+                    warn("limited discovery in other repositories")
+                    break
+                if unknown_counts.get(repo.lower(), 0) >= DISCOVERY_MAX_COMMITS_PER_OTHER_REPO:
+                    continue
+                unknown_counts[repo.lower()] = unknown_counts.get(repo.lower(), 0) + 1
+                unknown_total += 1
+                map_commit(repo, commit)
+            except DiscoveryStopped:
+                raise
+            except Exception as error:
+                warn(f"skipping a commit: {error}")
+    except Exception as error:
+        warn(f"discovery stopped; keeping available PRs: {error}")
+
+    return discovered
+
+
+def trace_unmerged_commits(authored, request, map_commit, checked_commits, warn):
+    """Trace commits from my closed, unmerged PRs into PRs opened by others."""
+    unmerged = [
+        item for item in authored
+        if item["state"] == "closed" and not item["pull_request"].get("merged_at")
+    ]
+    unmerged.sort(key=lambda item: item["updated_at"], reverse=True)
+    unmerged = unmerged[:DISCOVERY_MAX_TRACED_PRS]
+    if not unmerged:
+        return
+    if not (os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")):
+        warn("skipping original-commit tracing without a token")
+        return
+
+    # GraphQL returns the original commits and their associated PRs together.
+    for start in range(0, len(unmerged), 5):
+        batch = unmerged[start:start + 5]
+        parts = []
+        for index, item in enumerate(batch):
+            repo = item["repository_url"].split("/repos/")[1]
+            owner, name = repo.split("/")
+            parts.append(
+                f"p{index}: repository(owner: {json.dumps(owner)}, name: {json.dumps(name)}) {{"
+                f" pullRequest(number: {int(item['number'])}) {{"
+                " commits(first: 50) { nodes { commit {"
+                " oid author { user { login } }"
+                " associatedPullRequests(first: 10) { nodes {"
+                " number state author { login } repository { nameWithOwner }"
+                " } } } } }"
+                " } }"
+            )
+        try:
+            result = request("graphql", {"query": "{ " + " ".join(parts) + " }"})
+            if result.get("errors"):
+                warn("GitHub returned partial results while tracing unmerged PRs")
+            data = result.get("data") or {}
+        except DiscoveryStopped:
+            raise
+        except Exception as error:
+            warn(f"could not trace unmerged PRs: {error}")
+            continue
+
+        for index, item in enumerate(batch):
+            repo = item["repository_url"].split("/repos/")[1]
+            try:
+                pull = (data.get(f"p{index}") or {}).get("pullRequest") or {}
+                for node in (pull.get("commits") or {}).get("nodes") or []:
+                    commit = node["commit"]
+                    login = ((commit.get("author") or {}).get("user") or {}).get("login")
+                    if not is_user(login):
+                        continue
+                    sha = commit["oid"]
+                    if (repo.lower(), sha) in checked_commits:
+                        continue
+                    related = False
+                    for other in commit["associatedPullRequests"]["nodes"]:
+                        other_login = (other.get("author") or {}).get("login")
+                        if (
+                            other["repository"]["nameWithOwner"].lower() == repo.lower()
+                            and other_login and not is_user(other_login)
+                            and other["state"] in ("OPEN", "MERGED")
+                        ):
+                            related = True
+                            break
+                    if related:
+                        map_commit(repo, {"sha": sha, "author": {"login": login}, "parents": []})
+            except DiscoveryStopped:
+                raise
+            except Exception as error:
+                warn(f"could not trace {repo}#{item['number']}: {error}")
+
+
 def fetch_pull_requests():
     pull_requests = []
     items = search_github("issues", f"is:pr is:public author:{USERNAME} -user:{USERNAME}")
@@ -100,9 +434,12 @@ def fetch_pull_requests():
         (item["repository_url"].split("/repos/")[1].lower(), item["number"])
         for item in items
     }
-    headers = {"Accept": "application/vnd.github+json"}
-    if os.environ.get("GH_TOKEN"):
-        headers["Authorization"] = "Bearer " + os.environ["GH_TOKEN"]
+    items.extend(discover_contributed_pull_requests(items))
+    seen.update(
+        (item["repository_url"].split("/repos/")[1].lower(), item["number"])
+        for item in items
+    )
+    headers = github_headers()
     for repo, number in EXTRA_PRS:
         if (repo.lower(), number) in seen:
             continue
