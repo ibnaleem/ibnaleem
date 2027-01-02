@@ -50,10 +50,11 @@
 |---|---|---|---|---|---|
 | [rokartur/rscode#1589](https://github.com/rokartur/rscode/pull/1589) | fix(webview): keep Windows webviews visible under menus and dialogs | L |  | 2026-12-22 | 11d |
 
-**Merged (16)**
+**Merged (18)**
 
 | PR | Change | Size | Rating | Opened | Time to merge |
 |---|---|---|---|---|---|
+| [NousResearch/hermes-agent#178251](https://github.com/NousResearch/hermes-agent/pull/178251) | fix(agent): next-prompt suggestions can work on agent CLIs that run no tools of their own (salvage #174640) |  |  | 2026-12-28 | 9h |
 | [openclaw/openclaw#233266](https://github.com/openclaw/openclaw/pull/233266) | fix: tell agents when a late phone notification was posted | XS | 🦞 diamond lobster | 2026-12-26 | 29h |
 | [erkamyaman/rust-anything#2963](https://github.com/erkamyaman/rust-anything/pull/2963) | fix: pin uuid.uuid4 with record --pin-clock |  |  | 2026-12-25 | 26h |
 | [microsoft/FreeHand#877](https://github.com/microsoft/FreeHand/pull/877) | Show a daily terminal update notice and handle malformed cached versions |  |  | 2026-12-20 | 6d |
@@ -64,6 +65,7 @@
 | [openclaw/openclaw#222481](https://github.com/openclaw/openclaw/pull/222481) | fix: show the full saved reply when opening a shortened message on iOS | S | 🦞 diamond lobster | 2026-12-14 | 2d |
 | [erkamyaman/sleepytoken#452](https://github.com/erkamyaman/sleepytoken/pull/452) | fix(report): say a fix branch's checkpoints skipped the repo's git hooks |  |  | 2026-12-16 | 4h |
 | [erkamyaman/sleepytoken#357](https://github.com/erkamyaman/sleepytoken/pull/357) | feat(sources): read OpenCode sessions from its SQLite database |  |  | 2026-12-14 | 7h |
+| [JuliusBrussee/caveman#1395](https://github.com/JuliusBrussee/caveman/pull/1395) | daily triage: advisor-tool declaration left every Claude Code request unpriced (#1465); the Mastra canary pinned a framework assumption, not the adapter (#1463); plus earlier runs |  |  | 2026-10-25 | 12d |
 | [Jayy001/Search-That-Hash#210](https://github.com/Jayy001/Search-That-Hash/pull/210) | Weakpass integration |  |  | 2025-01-20 | 44d |
 | [sherlock-project/sherlock#2394](https://github.com/sherlock-project/sherlock/pull/2394) | Add Bluesky Support |  |  | 2025-01-20 | 14d |
 | [nmcassa/letterboxdpy#30](https://github.com/nmcassa/letterboxdpy/pull/30) | Refactor jsonify to return JSON string directly |  |  | 2024-04-12 | 4h |
